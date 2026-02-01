@@ -1,0 +1,59 @@
+body {
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.thumb {
+  width: 100%;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: transform 0.3s;
+  box-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+.thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(255,255,255,0.8);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.lightbox img {
+  max-width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 0 30px white;
+}
+
+.lightbox button {
+  background: #222;
+  color: white;
+  border: none;
+  font-size: 22px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+#close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 26px;
+}

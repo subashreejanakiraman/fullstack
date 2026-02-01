@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background:cyan;
+}
+h1 {
+  text-align: center;
+  color:blueviolet;
+  text-decoration:dashed;
+  text-decoration-line: underline;
+}
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+input, select {
+  padding: 8px;
+  font-size: 16px;
+}
+.books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
+.available {
+  background: green;
+}
+.issued {
+  background: red;
+}
+.hidden {
+  display: none;
+}
+mark {
+  background:yellow;
+}

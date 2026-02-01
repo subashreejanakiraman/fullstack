@@ -1,0 +1,32 @@
+#head{
+    text-align: center;
+    text-decoration: dotted;
+    color:slategrey;
+    font-size:35px;
+}
+#tableForm{
+    text-align: center;
+}
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+form {
+    margin-bottom: 15px;
+}
+
+input {
+    margin: 5px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}

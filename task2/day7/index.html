@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Library Catalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📚 Mini Library Catalog</h1>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search by title...">
+    
+    <select id="categorySelect">
+      <option value="all">All Categories</option>
+      <option value="Fiction">Fiction</option>
+      <option value="Science">Science</option>
+      <option value="Technology">Technology</option>
+    </select>
+  </div>
+
+  <div id="booksContainer" class="books"></div>
+
+  <p id="noResult" class="hidden">There is no stack😕 👎</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
